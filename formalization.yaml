@@ -33,7 +33,7 @@ sources:
   - title: "Simple perfect squared squares of orders 27, 28 and 29"
     authors: ["Stuart Anderson"]
     type: other
-    relationship: background
+    relationship: adapts
     id: "https://www.squaring.net/sq/ss/spss/spss.html"
     note: "Source of the square templates used in the finite certificates."
 related_formalizations:
