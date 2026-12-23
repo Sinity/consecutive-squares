@@ -146,7 +146,7 @@
   \fill[ink] (#1+\ga,#2+\ga) rectangle ++(#4,#4);}
 \makeatother
 \hypersetup{pdftitle={Consecutive squares in disjoint rectangles},pdfsubject={A partition theorem for consecutive square sizes},pdfkeywords={squared rectangles, perfect dissections, Fibonacci numbers}}
-\field{TILINGS}\version{Version 3}\paperdate{23 December 2026}
+\field{TILINGS}\version{Version 4}\paperdate{23 December 2026}
 \shorttitle{Consecutive squares in disjoint rectangles}
 \footlinks{\hyperref[cert]{Finite certificates}\slashsep\hyperref[transfer]{Moving a square}}
 \newcommand{\Z}{\mathbb Z}
@@ -953,7 +953,9 @@ source orders and pages~\cite{2}. Only the prime widths specified in
 Section~7 are used. All finite checks use exact integers.
 
 The Lean theorem \href{https://github.com/Sinity/consecutive-squares/blob/main/IntegerCheck.lean}{\texttt{ConsecutiveInteger.all\_large}} is the theorem of this paper. It follows from \lean{Consecutive.all_large}, which has real coordinates, by the rounding described in Section~12.
-Sections~8--12 follow its argument and use its constants. The names in brackets after the lemmas are Lean theorems in the namespace \lean{Consecutive} or in a namespace inside it, mostly \lean{WeightedArith}. The coordinate checker alone
+Sections~8--12 follow its argument and use its constants. The names in brackets after the lemmas are Lean theorems in the namespace \lean{Consecutive} or in a namespace inside it, mostly \lean{WeightedArith}.
+The definition \lean{Tiles} for real coordinates and the Lean statement of the original question were supplied by max-otc's formalization for Left to Solve~\cite{5}.
+The coordinate checker alone
 verifies only the finite data.
 
 \newpage
@@ -968,6 +970,8 @@ verifies only the finite data.
 Fibonacci Quart. \textbf{39}(5) (2001), 439--443, \href{https://doi.org/10.1080/00150517.2001.12428701}{doi:10.1080/00150517.2001.12428701}.}
 \bibentry{4}{K.~S.~Kedlaya, \href{https://kskedlaya.org/ant/chap-primes-in-ap.html}{\emph{Primes in arithmetic progressions}},
 in: Notes on analytic number theory.}
+\bibentry{5}{max-otc, \href{https://github.com/lefttosolve2/open-math-agents/blob/e7c041c3837fa48c16290ff668b76e320cfe313b/statements/mo-332294.lean}{\emph{Lean statement of mo-332294}},
+Left to Solve, 29 November 2026.}
 
 \provenance{Sinity directed the project. OpenAI Codex and Anthropic Claude developed the
 construction and arguments. Codex produced the Lean formalization,
