@@ -1,5 +1,7 @@
 # Consecutive squares in disjoint rectangles
 
+**This repository has moved to [tilings](https://github.com/Sinity/tilings), folder [`papers/consecutive-squares`](https://github.com/Sinity/tilings/tree/main/papers/consecutive-squares), with its history.** New versions of the paper and of the Lean proofs appear only there. This repository stays readable but is no longer maintained.
+
 [Paper, version 4 (PDF)](paper/consecutive-squares.pdf) · [Statement](Challenge.lean) · [Lean proof](Solution.lean) · [Provenance](formalization.yaml) · [Original question](https://mathoverflow.net/questions/332294) · [Left to Solve submission](https://github.com/lefttosolve2/open-math-agents/pull/331009)
 
 [Hexagon 2612.05604](https://hexagonmath.org/2612.05604) · [Diderot](https://projectdiderot.com/papers/32f9df6c-a97f-4053-973f-44a0c1f9383b) · [Palomar registry entry](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000118&version=2). Since version 2 the paper prints the proof that Lean checks. The first version cited two theorems from the literature that the proof does not need.
@@ -38,7 +40,7 @@ Sections 8 to 12 of the paper follow the Lean proof and use its constants. They 
 
 - [One square of each size](https://github.com/Sinity/one-square-of-each-size): one square of each side 1, 2, 3, … tiles a quarter-plane and a half-plane.
 - [More tilings by different squares](https://github.com/Sinity/more-square-tilings): unbounded regions, prescribed multiplicities, surfaces, and the squares 1, …, *n* in a small square.
-- [The small squares cannot stay together](https://github.com/Sinity/connected-squares): in no tiling of the plane by different squares are the squares 1, …, *n* connected for all *n* ≤ 25 at once.
+- [The small squares cannot stay together](https://github.com/Sinity/connected-squares): in no tiling of the plane by different squares are the squares 1, …, *n* connected for all *n* ≤ 19 at once; for all *n* ≤ 18 there is one.
 - [Every triangle twice](https://github.com/Sinity/triangle-tilings): the plane tiled by equilateral triangles of sides 1, 2, 3, …, each side exactly twice.
 - [Odd tiles in a perfect squared square](https://github.com/Sinity/odd-tiles): if the sides have gcd 1, at least eight tiles are odd, and at least nine if the side of the square is odd.
 - [The tile gcd of perfect squared squares](https://github.com/Sinity/tile-gcd): deleting up to seven tiles never changes the gcd of the sides.
